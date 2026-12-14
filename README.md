@@ -1,69 +1,94 @@
+[README.md](https://github.com/user-attachments/files/36302017/README.md)
+# PING PONG ATARI - MATEO BRAVO
 
-# 🏓 Ping Pong Atari en Python
+## PROYECTO INTEGRADOR - LÓGICA DE PROGRAMACIÓN
 
-**Proyecto Integrador – Lógica de Programación (UIDE)**
-*El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas*
+**Nombre del proyecto:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
-- **Integrante:** Diego Mateo Bravo Narváez
-- **Carrera:** Ingeniería en Software, primer semestre
-- **Fecha:** 13 de diciembre de 2026
+**Integrante:** Diego Mateo Bravo Narváez
+
+**Carrera:** Ingeniería en Software, primer semestre, UIDE
+
+**Fecha:** 13 de diciembre de 2026
 
 ---
 
-## ¿Qué problema se aborda?
+## OBJETIVO DEL PROGRAMA
 
-En 1972, el juego Pong de Atari demostró que una computadora también podía servir para entretener y para reunir a dos personas frente a una misma pantalla. Este proyecto recrea ese juego para mostrar cómo unas pocas reglas de lógica pueden convertirse en una experiencia social, y cómo esa tecnología tan simple dio inicio a toda la industria de los videojuegos que conocemos hoy.
+Mi objetivo fue crear en Python mi propia versión del Ping Pong de Atari, uno de los primeros videojuegos de la historia (1972). Elegí este juego porque con reglas muy simples logró que dos personas compitieran frente a una misma pantalla, y así empezó la industria de los videojuegos que conocemos hoy. En este proyecto apliqué lo que aprendí en las cuatro unidades de la materia.
 
-## Objetivo del sistema
+---
 
-Programar en Python un juego de Ping Pong para dos jugadores, aplicando lo aprendido en las cuatro unidades de la materia: diagramas, entorno de desarrollo (VS Code y GitHub), estructuras lógicas y repetitivas, estructuras de datos y funciones.
+## ¿CÓMO FUNCIONA?
 
-## ¿Cómo se juega?
+1. Al ejecutar el programa, en la consola cada jugador debe aplastar una de sus teclas para ingresar:
+   - Jugador Uno: **W** o **S**
+   - Jugador Dos: **I** o **K**
+   - Si se equivoca, el programa dice **"VUELVA A INTENTAR"**.
+2. Después se abre una ventana con la cancha, las dos paletas, la pelota y el marcador.
+3. Cada jugador mueve su paleta:
+   - Jugador Uno (izquierda, celeste): **W** sube y **S** baja.
+   - Jugador Dos (derecha, naranja): **I** sube y **K** baja.
+4. La pelota rebota en los bordes de arriba y de abajo, y también en las paletas. Cada vez que toca una paleta va un poco más rápido.
+5. Si la pelota pasa la paleta de un jugador, el punto es para el otro.
+6. Gana el primero que llegue a **10 puntos**.
 
-1. Ejecuta el programa: `python ProyectoPingPong-MateoBravo.py`
-2. En la consola, cada jugador confirma sus teclas:
-   - **Jugador Uno:** W (arriba) y S (abajo)
-   - **Jugador Dos:** I (arriba) y K (abajo)
-3. Se abre la ventana del juego. Mueve tu paleta para devolver la pelota.
-4. Si la pelota pasa tu paleta, el punto es para el rival.
-5. **Gana el primero en llegar a 10 puntos.**
+---
 
-> Solo necesitas Python 3. No hace falta instalar nada más.
+## FUNCIONALIDADES
 
-## Funcionalidades
+- Validación de las teclas de cada jugador.
+- Ventana de juego con cancha, paletas, pelota y marcador.
+- Movimiento de las paletas sin que se salgan de la cancha.
+- Rebote de la pelota en los bordes y en las paletas.
+- La pelota se acelera con cada golpe.
+- Marcador en pantalla y en consola en cada ronda.
+- Mensaje del ganador y marcador final.
 
-- Validación de las teclas de cada jugador en la consola ("VUELVA A INTENTAR" si se equivoca).
-- Ventana de juego con dos paletas de colores y una pelota.
-- La pelota rebota en los bordes y en las paletas.
-- Cada vez que la pelota toca una paleta, se acelera.
-- Marcador que se actualiza en cada punto.
-- Mensaje con el ganador y resumen en la consola de quién ganó cada punto.
+---
 
-## Lo que aprendí y dónde lo usé
+## ¿CÓMO EJECUTARLO?
 
-| Tema de la materia | Dónde está en el código |
+Se necesita tener Python 3 instalado. No hace falta instalar nada más, porque `turtle` y `time` ya vienen con Python.
+
+```
+python ProyectoPingPong-MateoBravo.py
+```
+
+---
+
+## LO QUE APLIQUÉ DE LA MATERIA
+
+| Tema | Dónde lo usé |
 |---|---|
 | Variables | `puntosJugadorUno`, `puntosJugadorDos`, `puntosParaGanar`, `velocidadX`, `velocidadY` |
-| Entrada y salida (`input`, `print`) | Validación de teclas y mensajes de cada ronda |
-| Condicionales `if / else` | Rebotes, puntos y ganador |
-| Bucles `while` | Validación de teclas, bucle principal del juego y movimiento de la pelota |
-| Funciones | `jugadorUnoArriba()`, `jugadorUnoAbajo()`, `jugadorDosArriba()` y `jugadorDosAbajo()` mueven las paletas |
-| Librerías | `turtle` (ventana del juego) y `time` (velocidad) |
+| `input` y `print` | Para ingresar las teclas y mostrar las rondas y el ganador |
+| Condicionales `if / else` | Para los rebotes, los puntos y el ganador |
+| Bucles `while` | Para validar las teclas, para el bucle principal y para el movimiento de la pelota |
+| Tuplas | `tamanoCancha` y `colores`, porque son datos que no cambian |
+| Diccionario | `controles`, guarda la tecla de cada movimiento |
+| Funciones | `jugadorUnoArriba()`, `jugadorUnoAbajo()`, `jugadorDosArriba()` y `jugadorDosAbajo()` |
+| Herramientas | Visual Studio Code, GitHub y Raptor |
 
-## Archivos del repositorio
+---
 
-- `ProyectoPingPong-MateoBravo.py`: código del juego
-- `Diagramas/`: casos de uso, diagrama de flujo y arquitectura (PNG)
-- `DIAGRAMAS - PING PONG ATARI - MATEO BRAVO.rap` y su foto `.jpg`: diagrama en Raptor de la validación de jugadores
-- `VIDEO EXPLICANDO`: enlace al video demostrativo
+## ARCHIVOS DEL REPOSITORIO
 
-## Diagramas
+- `ProyectoPingPong-MateoBravo.py`: código del juego.
+- `Diagramas/`: diagrama de casos de uso, diagrama de flujo y diagrama de arquitectura.
+- `DIAGRAMAS - PING PONG ATARI - MATEO BRAVO.rap`: diagrama en Raptor.
+- `DIAGRAMAS - PING PONG ATARI - MATEO BRAVO EN FOTO.jpg`: foto del diagrama en Raptor.
+- `VIDEO EXPLICANDO`: enlace del video donde explico mi proyecto.
 
-**Casos de uso**
+---
+
+## DIAGRAMAS
+
+### CASOS DE USO
 ![Casos de uso](Diagramas/Casos%20de%20Uso.png)
 
-**Diagrama de flujo**
+### DIAGRAMA DE FLUJO
 ![Diagrama de flujo](Diagramas/Diagrama%20de%20Flujo.png)
 
-**Arquitectura**
+### ARQUITECTURA
 ![Arquitectura](Diagramas/Arquitectura.png)
