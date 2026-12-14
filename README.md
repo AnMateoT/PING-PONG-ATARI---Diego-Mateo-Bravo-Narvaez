@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36305120/README.md)
 # PING PONG ATARI - MATEO BRAVO
 
 ## PROYECTO INTEGRADOR - LÓGICA DE PROGRAMACIÓN
